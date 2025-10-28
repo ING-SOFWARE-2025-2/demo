@@ -19,7 +19,7 @@ Route::get('/', function () {
 
     $estudiante->save();*/
 
-    return $estudiante;
+    //return $estudiante;
 
     //return view('welcome');
 });
@@ -35,7 +35,6 @@ Route::get('/ejemplo', function() {
 });
 
 
-Route::get('/estudiantes', [EstudianteController::class, 'index'])->name('estudiantes.index');
-
+//Route::get('/estudiantes', [EstudianteController::class, 'index'])->name('estudiantes.index');
 //Route::post('/estudiantes', [EstudianteController::class, 'store'])->name('estudiantes.store');
 //Route::resource('/estudiantes', EstudianteController::class);

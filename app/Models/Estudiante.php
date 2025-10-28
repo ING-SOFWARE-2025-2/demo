@@ -7,4 +7,6 @@ use Illuminate\Database\Eloquent\{Model,SoftDeletes};
 class Estudiante extends Model
 {
     use SoftDeletes;
+
+    protected $guarded = [];
 }

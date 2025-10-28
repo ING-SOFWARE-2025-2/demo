@@ -17,11 +17,26 @@ class EstudianteController extends Controller
 
     public function store(Request $request) {
 
-
-        return $request->all();
-
         $estudiante = Estudiante::create($request->all());
 
         return $estudiante;
+    }
+
+    public function update(Request $request, $id) {
+
+        $estudiante = Estudiante::find($id);
+
+        $estudiante->update($request->all());
+
+        return $estudiante;
+    }
+
+    public function destroy($id) {
+
+        $estudiante = Estudiante::find($id);
+
+        $estudiante->delete();
+
+        return 'ok';
     }
 }
